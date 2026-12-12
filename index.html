@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -169,7 +169,7 @@ body::after{content:'';position:fixed;inset:0;z-index:-1;pointer-events:none;bac
 
 /* ===== TARJETAS .DOCX ===== */
 .docs{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:34px;margin-top:10px}
-.docs:not(:has(.doc))::before{content:"✠  Aún no hay documentos en esta sala  ✠";grid-column:1/-1;text-align:center;font-style:italic;color:var(--gold);opacity:.7;padding:40px 0}
+.docs:not(:has(.doc))::before{content:"✠  No documents in this hall yet  ✠";grid-column:1/-1;text-align:center;font-style:italic;color:var(--gold);opacity:.7;padding:40px 0}
 .doc{background:linear-gradient(160deg,#240510,#0b0309);border:1px solid var(--gold);box-shadow:0 0 0 4px #07030a,0 0 0 5px var(--blood),0 10px 30px #000;transition:.3s}
 .doc:hover{box-shadow:0 0 0 4px #07030a,0 0 0 5px var(--crimson),0 0 34px #c4152f88;transform:translateY(-4px)}
 .doc-view{aspect-ratio:4/3;background:#e9e2d4;border-bottom:1px solid var(--gold);overflow:hidden}
@@ -232,8 +232,8 @@ body{font-size:clamp(1.05rem,.98rem + .35vw,1.2rem)}
 
 /* ===== TOCADISCOS · GRAMÓFONOS DE SPEAKING ===== */
 .rec-head{margin-top:64px}
-.rec-head h3{font-family:var(--disp);font-weight:700;text-align:center;font-size:clamp(1.25rem,4vw,1.8rem);letter-spacing:.1em;color:var(--bone);text-shadow:0 0 18px var(--blood)}
-.rec-head h3::before,.rec-head h3::after{content:"⚜";font-size:.6em;color:var(--gold);margin:0 .6em;text-shadow:none;vertical-align:middle}
+.rec-head h4{font-family:var(--disp);font-weight:700;text-align:center;font-size:clamp(1.25rem,4vw,1.8rem);letter-spacing:.1em;color:var(--bone);text-shadow:0 0 18px var(--blood)}
+.rec-head h4::before,.rec-head h4::after{content:"⚜";font-size:.6em;color:var(--gold);margin:0 .6em;text-shadow:none;vertical-align:middle}
 .rec-head p{text-align:center;font-style:italic;color:var(--gold)}
 .rec-head .divider{margin:18px auto 30px}
 .phono-stage{position:relative;overflow:hidden;border-bottom:1px solid var(--gold);
@@ -306,15 +306,15 @@ body{font-size:clamp(1.05rem,.98rem + .35vw,1.2rem)}
 <!-- ===== BARRA SUPERIOR + MENÚ HAMBURGUESA ===== -->
 <!-- ===== BARRA SUPERIOR + MENÚ HAMBURGUESA ===== -->
 <header class="top">
-  <button class="burger" id="burger" aria-label="Abrir menú" aria-expanded="false"><i></i><i></i><i></i></button>
-  <a class="brand" href="index.html" aria-label="CECyTEM, ir al inicio">
+  <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false"><i></i><i></i><i></i></button>
+  <a class="brand" href="index.html" aria-label="CECyTEM, go to home">
     <!-- >>>>>> LOGO DEL CECyTEM: escribe la URL (o ruta) dentro de src="" <<<<<< -->
     <img src="img/cecytem.png" alt="CECyTEM">
     <span>CECyTEM</span>
   </a>
 </header>
-<nav class="drawer" id="drawer" aria-label="Menú principal">
-  <a href="index.html" class="act">Inicio</a>
+<nav class="drawer" id="drawer" aria-label="Main menu">
+  <a href="index.html" class="act">Home</a>
   <a href="reading/index.html">Reading</a>
   <a href="speaking/index.html">Speaking</a>
   <a href="writing/index.html">Writing</a>
@@ -345,7 +345,7 @@ body{font-size:clamp(1.05rem,.98rem + .35vw,1.2rem)}
     <div class="hero">
       <div class="cross">✠</div>
       <h1>Dorian Alexander<br>de la O Aguirre</h1>
-      <div class="meta"><span>Grupo 507</span><span>English</span></div>
+      <div class="meta"><span>Group 507</span><span>English</span></div>
     </div>
   
   </div>
@@ -357,8 +357,8 @@ body{font-size:clamp(1.05rem,.98rem + .35vw,1.2rem)}
   </article>
 
   <div class="gallery">
-    <figure class="arch"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Sainte-Chapelle-Rose-window.jpg?width=600" alt="Rosetón de la Sainte-Chapelle" loading="lazy"><figcaption><small></small></figcaption></figure>
-    <figure class="arch"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Roosvenster%20van%20de%20notre%20dame%20de%20paris.jpg?width=600" alt="Rosetón de Notre-Dame" loading="lazy"><figcaption><small></small></figcaption></figure>
+    <figure class="arch"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Sainte-Chapelle-Rose-window.jpg?width=600" alt="Rose window of the Sainte-Chapelle" loading="lazy"><figcaption><small></small></figcaption></figure>
+    <figure class="arch"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Roosvenster%20van%20de%20notre%20dame%20de%20paris.jpg?width=600" alt="Rose window of Notre-Dame" loading="lazy"><figcaption><small></small></figcaption></figure>
   </div>
 
   <div class="divider">⚜ ✠ ⚜</div>
@@ -368,22 +368,22 @@ body{font-size:clamp(1.05rem,.98rem + .35vw,1.2rem)}
     <i>✠</i><i>✠</i>
     <div class="photo">
       <!-- >>>>>> PON AQUÍ TU FOTO: escribe la URL dentro de src="" <<<<<< -->
-      <img src="img/IMG_20260816_181107_414~4.jpg" alt="Foto de Dorian Alexander de la O Aguirre">
-      <span>Aquí va tu foto<br>(edita el src="" de la etiqueta img)</span>
+      <img src="img/IMG_20260816_181107_414~4.jpg" alt="Photo of Dorian Alexander de la O Aguirre">
+      <span>Your photo goes here<br>(edit the src="" of the img tag)</span>
     </div>
-    <div class="caption">Dorian Alexander de la O Aguirre<small>Grupo 507 · English</small><small>Maestro: Sergio Alejandro González Rodríguez</small></div>
+    <div class="caption">Dorian Alexander de la O Aguirre<small>Group 507 · English</small><small>Teacher: Sergio Alejandro González Rodríguez</small></div>
   </div>
 </section>
 
 </main>
 
-<footer>✠ Dorian Alexander de la O Aguirre · 507 · English ✠<small>Maestro: Sergio Alejandro González Rodríguez</small></footer>
+<footer>✠ Dorian Alexander de la O Aguirre · 507 · English ✠<small>Teacher: Sergio Alejandro González Rodríguez</small></footer>
 
 <script>
 /* ===== MENÚ ===== */
 const burger=document.getElementById('burger'),drawer=document.getElementById('drawer'),veil=document.getElementById('veil');
 function menu(open){drawer.classList.toggle('open',open);veil.classList.toggle('on',open);
-  burger.setAttribute('aria-expanded',open);burger.setAttribute('aria-label',open?'Cerrar menú':'Abrir menú')}
+  burger.setAttribute('aria-expanded',open);burger.setAttribute('aria-label',open?'Close menu':'Open menu')}
 burger.onclick=()=>menu(!drawer.classList.contains('open'));
 veil.onclick=()=>menu(false);
 document.addEventListener('keydown',e=>{if(e.key==='Escape')menu(false)});
